@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ігор Печонка</title>
+<meta name="claude:search" content="Portfolio website of motion designer and video editor Igor Pechonka in Ukrainian and English with a language switch. The first screen is a playable editing timeline whose layers are past jobs; below are four projects, three playable featured reels, a fold-out set of app ads for Play Any, DailyGift and Go!Live, skills, experience and contacts. Black with glowing orange.">
+<meta name="description" content="Моушн-дизайнер і відеомонтажер. Рекламні відео, 2D-анімація, ШІ-відео.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Sofia+Sans+Extra+Condensed:wght@800;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d0b0a;--deep:#050404;--mid:#221b16;--line:#4a3a2e;--ink:#fbf6f2;--soft:#cdbfb4;--or:#ff7a1a;--red:#050404}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;font-weight:900;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,64px)}p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+button,.btn{font:700 16px/1 Onest,sans-serif;min-height:46px;border:0;border-radius:8px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;padding:0 20px;text-decoration:none;background:var(--or);color:#1b0d03}.btn.g{background:none;box-shadow:inset 0 0 0 2px var(--line);color:var(--ink)}
+.btn:not(.g){box-shadow:0 0 26px #ff7a1a66}.btn{transition:box-shadow .25s}.btn:not(.g):hover{box-shadow:0 0 44px #ff7a1ab3}.btn.g:hover{box-shadow:inset 0 0 0 2px var(--or),0 0 26px #ff7a1a55}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--deep);padding:10px max(5vw,18px)}nav .in{display:flex;align-items:center;gap:26px}
+nav a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 0}nav a:hover{color:var(--or)}nav .me{font:900 25px/1 "Sofia Sans Extra Condensed",sans-serif;margin-right:auto}
+.lang{display:flex;background:var(--mid);border-radius:8px;padding:3px}.lang button{min-height:40px;min-width:48px;background:none;color:var(--soft);border-radius:6px;font-size:15px}.lang [aria-pressed=true]{background:var(--or);color:#1b0d03}
+@media(max-width:760px){nav .l{display:none}}
+</style>
+<nav><div class="in"><a class="me" href="#top" data-i="name">Ігор Печонка</a><a class="l" href="#work" data-i="n1">Роботи</a><a class="l" href="#reels" data-i="n5">Рілси</a><a class="l" href="#skills" data-i="n2">Навички</a><a class="l" href="#jobs" data-i="n3">Досвід</a><a class="l" href="#contact" data-i="n4">Контакти</a>
+<div class="lang" role="group" aria-label="Мова / Language"><button id="l-uk" lang="uk" aria-pressed="true">UA</button><button id="l-en" lang="en" aria-pressed="false">EN</button></div></div></nav>
+<style>
+#top{padding:clamp(28px,4vw,56px) max(5vw,18px) clamp(36px,5vw,64px)}
+.hd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
+h1{font-size:clamp(58px,9.4vw,124px);line-height:.84;letter-spacing:-.01em}
+.hd p{font-size:18px;color:var(--soft)}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#top{background:radial-gradient(60% 50% at 72% 42%,#ff6a0038,transparent 70%)}.ae{background:var(--deep);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #ff7a1a55,0 0 90px #ff6a0040}
+#stage{display:block;width:100%;height:clamp(210px,27vw,330px);background:#140d08}
+.ctl{display:flex;align-items:center;gap:16px;padding:10px 16px;border-top:2px solid #2a1f17}
+#play{width:46px;background:var(--or);color:#1b0d03;display:grid;place-items:center;padding:0}#play svg{width:18px;height:18px}
+#now{font-weight:700}#yr{margin-left:auto;font:900 30px/1 "Sofia Sans Extra Condensed",sans-serif;font-variant-numeric:tabular-nums;color:var(--or)}
+#tl{position:relative;padding:30px 0 12px;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;margin:0 16px 12px 0}
+.ly{display:grid;grid-template-columns:170px minmax(0,1fr);height:34px;align-items:center;border-top:1px solid #2a1f17}.ly>span{padding-left:16px;font-size:14.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ly.on>span{color:#fff;font-weight:700}
+.tr{position:relative;height:100%}.tr i{position:absolute;top:6px;bottom:6px;border-radius:4px;background:#5a4636}.ly.on i{background:var(--or);box-shadow:0 0 18px #ff7a1acc}.ly i::before,.ly i::after{content:"";position:absolute;top:50%;width:9px;height:9px;background:#fff;transform:translate(-50%,-50%) rotate(45deg) }.ly i::before{left:0}.ly i::after{left:100%}
+#ax{position:absolute;left:170px;right:0;top:4px;height:22px;font-size:13px;color:var(--soft)}#ax b{position:absolute;font-weight:500;transform:translateX(-50%)}
+#ph{position:absolute;left:170px;right:0;top:0;bottom:0;pointer-events:none}#ph i{position:absolute;top:2px;bottom:0;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 12px #ff9a4d}#ph i::before{content:"";position:absolute;left:-7px;top:0;width:16px;height:16px;background:#fff;clip-path:polygon(0 0,100% 0,100% 55%,50% 100%,0 55%)}
+@media(max-width:760px){.hd{grid-template-columns:minmax(0,1fr)}.ly{grid-template-columns:104px minmax(0,1fr)}.ly>span{font-size:13px;padding-left:10px}#ax,#ph{left:104px}#ax b:nth-child(even){display:none}}
+</style>
+<header id="top"><div class="in"><div class="hd"><h1 data-i="h1">Ігор<br>Печонка</h1><div><p data-i="lead">Моушн-дизайнер і відеомонтажер. Роблю рекламні відео, 2D-анімацію та ШІ-відео від ідеї до готового ролика зі звуком. Автоматизую процеси за допомогою штучного інтелекту.</p><div class="act"><a class="btn" href="#work" data-i="b1">Дивитися роботи</a><a class="btn g" href="#contact" data-i="b2">Написати мені</a></div></div></div>
+<div class="ae"><canvas id="stage" role="img" aria-label="Animated scene"></canvas><div class="ctl"><button id="play" aria-label="Пауза"></button><span id="now"></span><span id="yr"></span></div>
+<div id="tl" role="slider" tabindex="0" aria-label="Таймлайн кар'єри" aria-valuemin="2019" aria-valuemax="2026"><div id="ax"></div><div id="lys"></div><div id="ph"><i></i></div></div></div></div></header>
+<style>
+#work{background:var(--deep)}.wk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 28px;margin-top:36px}
+.wk a{text-decoration:none;grid-column:span 6}
+.wk a:hover .im{box-shadow:0 0 50px #ff7a1a66}.wk .im{transition:box-shadow .3s;border-radius:12px;overflow:hidden;aspect-ratio:808/632;position:relative;background:none}.wk img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.wk a:hover img{transform:scale(1.05)}
+.wk .im{border-radius:30px}
+.gl{position:absolute;z-index:1;inset:0;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.03) 34%,rgba(255,255,255,.02) 68%,rgba(255,255,255,.11)),rgba(20,18,17,.6);-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:inset 0 1.5px 1px rgba(255,255,255,.6),inset 1.5px 0 1px rgba(255,255,255,.25),inset 0 -1.5px 1px rgba(255,255,255,.28),inset 0 0 26px rgba(255,255,255,.09),0 14px 34px rgba(0,0,0,.5)}
+.gl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}.gl video.on{opacity:1}
+.gl::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.2) 50%,transparent 60%);transform:translateX(-110%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}.wk a:hover .gl::after,.wk a:focus-visible .gl::after{transform:translateX(110%)}
+@media(max-width:760px){.gl{border-radius:24px}.wk .im{border-radius:24px}}
+.wk h3{font-size:34px;margin:16px 0 6px}.wk a:hover h3{color:var(--or)}.wk p{color:var(--soft);font-size:16px}.wk small{display:block;margin-top:6px;font-size:14.5px;color:var(--or)}
+@media(max-width:760px){.wk a:nth-child(n){grid-column:1/-1}}
+</style>
+<section id="work" class="band"><div class="in"><h2 data-i="w">Вибрані роботи</h2><div class="wk" id="wk"></div></div></section>
+<style>
+#reels{background:radial-gradient(70% 60% at 30% 45%,#ff6a0030,transparent 72%),#0d0b0a}
+.mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:36px}
+.vd{display:block;width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;object-fit:cover;box-shadow:0 0 44px #ff6a0038}
+.mo h3{font-size:44px;margin-top:20px}.mo p{margin-top:8px;color:var(--soft);font-size:16.5px}.mo .cr{font-size:15px}
+#mb{margin-top:34px;gap:12px}#mb svg{width:16px;height:16px;transition:transform .4s}#mb[aria-expanded=true] svg{transform:rotate(180deg)}
+#more{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .6s cubic-bezier(.2,.8,.2,1),visibility 0s .6s}#more.op{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .6s cubic-bezier(.2,.8,.2,1)}
+#more>div{overflow:hidden;margin-inline:-44px;padding-inline:44px}.gp{padding-top:56px}.gp:last-child{padding-bottom:44px}.gp>h3{font-size:44px}.gp>p{color:var(--soft);margin:8px 0 24px}
+.rl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,28px)}.rl b{display:block;margin-top:12px}
+.sl{display:grid;place-items:center;text-align:center;padding:16px;background:#17110d;border:2px dashed var(--line);color:var(--soft);font-size:15px;box-shadow:none}
+@media(max-width:760px){.mo{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:22px -18px 0;padding:14px 18px 8px}.mo>div{flex:0 0 76%;scroll-snap-align:center}#more>div{margin-inline:-18px;padding-inline:18px}.rl{display:flex;width:auto;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:-18px;padding:0 18px 8px}.rl>div{flex:0 0 66%;scroll-snap-align:center}}
+</style>
+<section id="reels" class="band"><div class="in"><h2 data-i="r">Рілси</h2>
+<div class="mo">
+<div><video class="vd" src="video/motivation.mp4" poster="img/motivation.jpg" controls playsinline preload="none" aria-label="Мотивація"></video><h3 data-i="mt">Мотивація</h3><p data-i="md">Монтаж під біт, кінетична типографіка та ШІ-озвучення.</p><p class="cr" data-i="cr">У кадрі: TikTok-блогер @oleg_andriietskyi</p></div>
+<div><video class="vd" src="video/pa-madden-2.mp4" poster="img/pa-madden-2.jpg" controls playsinline preload="none" aria-label="Play Any"></video><h3>Play Any</h3><p data-i="pd">Реклама Madden NFL 27 на телефоні: сценка на весіллі, геймплей у руках і динамічні титри.</p></div>
+<div><video class="vd" src="video/dg-2.mp4" poster="img/dg-2.jpg" controls playsinline preload="none" aria-label="DailyGift"></video><h3>DailyGift</h3><p data-i="dd">Реклама у форматі подкасту: ведучий, стрічка відео та баланс на екрані.</p></div></div>
+<button class="btn" id="mb" aria-expanded="false" aria-controls="more"><span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="3"/></svg></button>
+<div id="more"><div id="gps"></div></div></div></section>
+<style>
+#skills{background:var(--or);color:#1f0f04}.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:36px}.sk h3{font-size:34px;margin-bottom:8px}.sk p{font-size:16.5px}
+.tw{margin-top:44px;padding-top:32px;border-top:2px solid #1f0f04;display:grid;gap:34px}.tw h3{font-size:34px}
+.ti{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.ti li{display:flex;align-items:center;gap:14px;background:#0d0b0a;color:#fbf6f2;border-radius:14px;padding:12px 14px;transition:box-shadow .25s,transform .25s}.ti li:hover{transform:translateY(-3px);box-shadow:0 12px 30px #5a240099}
+.ti svg{flex:none;width:46px;height:46px;padding:9px;border-radius:11px;background:#23160c;color:var(--or);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px #ff7a1a80)}
+.ti img{flex:none;width:46px;height:46px;border-radius:9px;box-shadow:0 0 14px #ff7a1a59}.md{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.md li{background:#0d0b0a;color:#fbf6f2;border-radius:14px;padding:16px 18px}.md b{display:block;font:900 32px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;color:var(--or);text-shadow:0 0 18px #ff7a1a80}.md span{display:block;margin-top:4px;font-size:14px;color:var(--soft)}@media(max-width:1000px){.md{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:540px){.md{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ti b{display:block;font-size:16px;line-height:1.25}.ti span{font-size:14px;color:var(--soft);line-height:1.3;display:block}
+@media(max-width:540px){.ti{grid-template-columns:repeat(2,minmax(0,1fr))}.ti li{flex-direction:column;align-items:flex-start;gap:10px}}
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="band"><div class="in"><h2 data-i="s">Що я роблю</h2><div class="sk" id="sk"></div><div class="tw"><div><h3 data-i="t1">Програми</h3><ul class="ti" id="t1"></ul></div><div><h3 data-i="t2">ШІ-інструменти</h3><ul class="ti" id="t2"></ul></div><div><h3 data-i="t3">Моделі для генерації відео</h3><ul class="md" id="t3"></ul></div></div></div></section>
+<style>
+.jb{margin-top:32px}.jb article{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,1.5fr);gap:8px 32px;padding:24px 0;border-top:1px solid var(--line)}.jb h3{font-size:32px}.jb time{color:var(--or);font-weight:500}.jb h3+span{color:var(--soft)}
+@media(max-width:860px){.jb article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="jobs" class="band"><div class="in"><h2 data-i="j">Досвід роботи</h2><div class="jb" id="jb"></div></div></section>
+<style>
+#contact{background:radial-gradient(80% 110% at 18% 110%,#ff6a0075,transparent 70%),var(--red)}.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px;align-items:end}.ct p{margin:18px 0 26px;font-size:18px;color:#e6d8cd}
+#mail{color:var(--or);text-shadow:0 0 34px #ff7a1a99;font:900 clamp(27px,3.4vw,44px)/1 "Sofia Sans Extra Condensed",sans-serif;text-underline-offset:.12em;text-decoration-thickness:3px;overflow-wrap:anywhere}
+.lk{display:flex;flex-wrap:wrap;gap:12px}.who{display:flex;gap:16px;align-items:center}.who img{width:88px;height:88px;border-radius:50%}.who span{display:block;color:#e6d8cd}
+footer{padding:20px max(5vw,18px);background:var(--deep);color:var(--soft);font-size:15px}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band"><div class="in ct"><div><h2 data-i="c">Зробімо відео разом</h2><p data-i="ct">Відкритий до повної зайнятості та фрилансу. Працюю віддалено або гібридно.</p><a id="mail" href="mailto:ihorpechonka@gmail.com">ihorpechonka@gmail.com</a></div>
+<div><div class="who"><img src="img/igor.jpg" alt=""><div><b data-i="name">Ігор Печонка</b><span data-i="loc">Городок, Львівська область</span></div></div><div class="lk" style="margin-top:22px"><button class="btn" id="cp" data-i="cp">Скопіювати пошту</button><a class="btn" href="https://www.behance.net/wrerrwewihorpechonka">Behance</a><a class="btn" href="https://www.linkedin.com/in/igor-pechonka-b7a22a211">LinkedIn</a></div></div></div></section>
+<footer><div class="in">© 2026 <span data-i="name">Ігор Печонка</span></div></footer>
+<script>{
+// ===== ТЕКСТИ. Українські стоять у HTML, англійські тут. Щоб додати мову, додайте словник і кнопку. =====
+const EN={name:'Igor Pechonka',n1:'Work',n2:'Skills',n5:'Reels',r:'Reels',mt:'Motivation',pd:'A Madden NFL 27 ad: a wedding scene, hands-on gameplay and dynamic captions.',dd:'An ad in podcast style: a host, the video feed and the balance on screen.',md:'Cut to the beat, with kinetic type and AI voice-over.',cr:'Featuring TikTok creator @oleg_andriietskyi',n3:'Experience',n4:'Contact',h1:'Igor<br>Pechonka',lead:'Motion designer and video editor. I make video ads, 2D animation and AI video, from the idea to a finished cut with sound. I automate workflows with artificial intelligence.',b1:'See my work',b2:'Write to me',w:'Selected work',s:'What I do',t1:'Software',t2:'AI tools',t3:'Video generation models',j:'Experience',c:'Let’s make a video',ct:'Open to full-time roles and freelance. Remote or hybrid.',loc:'Horodok, Lviv region, Ukraine',cp:'Copy email'};
+const UI={uk:{play:'Відтворити',pause:'Пауза',copied:'Скопійовано',more:'Більше роликів',less:'Згорнути',soon:'Тут буде відео',title:'Ігор Печонка'},en:{play:'Play',pause:'Pause',copied:'Copied',more:'More videos',less:'Show less',soon:'Video goes here',title:'Igor Pechonka'}};
+const B='https://www.behance.net/gallery/';
+const WORK=[
+ {v:1,img:'church',url:B+'257202065/Church-Srory',tools:'After Effects, Premiere Pro, Magnific',uk:['AI Cinematic Story','Кінематографічна історія, повністю згенерована ШІ та змонтована в єдиний сюжет.'],en:['AI Cinematic Story','A cinematic story generated entirely with AI and edited into one narrative.']},
+ {v:1,img:'reel',url:B+'122636153/PORTFOLIO',tools:'After Effects, Blender, Spine',uk:['Шоуріл','Моушн-дизайн і 2D-анімація: добірка роликів різних років.'],en:['Showreel','Motion design and 2D animation: a selection of pieces from different years.']},
+ {v:1,img:'friend',url:B+'257462147/AI-ASISTANT',tools:'After Effects, Premiere Pro, Higgsfield',uk:['AI Friend','Ролик про ШІ-помічника: персонаж-робот, згенеровані герої та субтитри.'],en:['AI Friend','A video about an AI assistant: a robot character, generated people and captions.']},
+ {v:1,img:'cartoon',url:B+'258029293/AI-DISNEP-STORY',tools:'After Effects, Magnific',uk:['AI Story: мультфільм','Та сама історія в стилі 3D-мультфільму. Персонажі створені за допомогою ШІ.'],en:['AI Story: animated','The same story as a 3D cartoon, with characters created using AI.']}];
+// v:true, коли файл video/<f>.mp4 лежить у папці. Обкладинка: img/<f>.jpg
+const ADS=[
+ {n:'Play Any',uk:'Реклама застосунку для гри в PS5, Xbox і PC-ігри на телефоні. Ринок США.',en:'Ads for an app that plays PS5, Xbox and PC games on a phone. US market.',l:[{f:'pa-forza-1',t:{uk:'Forza Horizon 6: візок',en:'Forza Horizon 6: shopping cart'},v:1},{f:'pa-forza-3',t:{uk:'Forza Horizon 6: автобус',en:'Forza Horizon 6: bus'},v:1},{f:'pa-valorant',t:'Valorant',v:1},{f:'pa-madden-3',t:{uk:'Madden NFL 27: вечеря',en:'Madden NFL 27: dinner'},v:1},{f:'pa-rivals',t:'Marvel Rivals',v:1}]},
+ {n:'DailyGift',uk:'Реклама застосунку, що дає винагороди за перегляд стрічки.',en:'Ads for an app that gives rewards for scrolling the feed.',l:[{f:'dg-4',t:{uk:'Подкаст удвох',en:'Podcast for two'},v:1},{f:'dg-5',t:{uk:'Подкаст у кемпері',en:'Camper van podcast'},v:1},{f:'dg-6',t:{uk:'Подкаст у студії',en:'Studio podcast'},v:1},{f:'dg-m6',t:{uk:'Моушн: ще 5 хвилин',en:'Motion: 5 more minutes'},v:1},{f:'dg-m7',t:{uk:'Моушн: 3 способи',en:'Motion: 3 ways'},v:1}]},
+ {n:'Go!Live',uk:'Реклама застосунку для відеочатів і прямих ефірів.',en:'Ads for a video chat and live streaming app.',l:[{f:'golive-1',t:{uk:'Моушн-промо',en:'Motion promo'},v:1},{f:'golive-2',t:{uk:'Прямий ефір',en:'Live stream'},v:1},{f:'golive-3',t:{uk:'Відеодзвінок',en:'Video call'},v:1}]}];
+const SK={uk:[['Монтаж','Монтаж і перемонтаж, кольорокорекція, візуальні ефекти, переходи.'],['Моушн-дизайн','2D-анімація, персонажі, інфографіка, кінетична типографіка, титри, логотипи.'],['ШІ-відео','Генерація відео, фото й голосу та поєднання їх із монтажем і анімацією.'],['Звук','Озвучення, саунд-дизайн, звукові ефекти, зведення.'],['Адаптація','Версії для YouTube, Meta, TikTok і LinkedIn: формат, тривалість, технічні вимоги.'],['Автоматизація','Автоматизую процеси за допомогою штучного інтелекту, скриптів і плагінів.']],
+en:[['Editing','Cutting and recutting, colour correction, visual effects, transitions.'],['Motion design','2D animation, characters, infographics, kinetic type, titles, logos.'],['AI video','Generating video, images and voice, then combining them with editing and animation.'],['Sound','Voice-over, sound design, effects, mixing.'],['Adaptation','Versions for YouTube, Meta, TikTok and LinkedIn: format, length, technical specs.'],['Automation','I automate workflows with artificial intelligence, scripts and plugins.']]};
+// Іконки намальовані для сайту. Щоб поставити офіційний логотип: допишіть 'img/ae.svg' п'ятим елементом у рядок програми
+const TOOLS={t1:[
+ ['After Effects','Анімація','Animation','<path d="M3 19C9 19 9 5 21 5"/><path d="M3 16.500l2.500 2.500L3 21.500.5 19zM21 2.500L23.500 5 21 7.500 18.500 5z"/>','img/icons/ae.png'],
+ ['Premiere Pro','Монтаж','Editing','<path d="M2 6h9v5H2zM14 6h8v5h-8zM2 14h5v5H2zM10 14h12v5H10zM12.500 2v20"/>','img/icons/pr.png'],
+ ['Photoshop','Графіка','Images','<path d="M12 3l9 5-9 5-9-5zM3 12.500l9 5 9-5M3 17l9 5 9-5"/>','img/icons/ps.png'],
+ ['Illustrator','Вектор','Vector','<path d="M4 19C4 9 9 5 12 5s8 4 8 14M5 5h14"/><path d="M10.500 3.500h3v3h-3zM2.500 17.500h3v3h-3zM18.500 17.500h3v3h-3z"/>','img/icons/ai.png'],
+ ['Audition','Звук','Sound','<path d="M2 12h2M6.500 8v8M10 4v16M13.500 9v6M17 6v12M20.500 11v2"/>','img/icons/au.png'],
+ ['Blender','3D','3D','<path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/>','img/icons/blender.png'],
+ ['Spine','2D-персонажі','2D characters','<circle cx="12" cy="4" r="2.500"/><path d="M12 6.500V14M12 9l-6 3M12 9l6 3M12 14l-4 7M12 14l4 7"/>','img/icons/spine.png'],
+ ['Figma','Макети','Layouts','<path d="M6 1v22M18 1v22M1 6h22M1 18h22"/>','img/icons/figma.png'],
+ ['Red Giant','Trapcode Suite','Trapcode Suite','<path d="M3 20h.01M7 15h.01M6 20h.01M11 17h.01M10 11h.01M14 13h.01M13 7h.01M17 9h.01M16 4h.01M20 5h.01M21 10h.01M18 14h.01" stroke-width="3"/>','img/icons/redgiant.png']],
+t2:[
+ ['Higgsfield','ШІ-відео','AI video','<path d="M2 7h13v11H2zM15 11l7-4v11l-7-4"/>','img/icons/higgsfield.png'],
+ ['Magnific','ШІ-фото й відео','AI images and video','<path d="M3 4h18v16H3zM3 16l5-5 4 4 3-3 6 5"/><circle cx="15.500" cy="8.500" r="1.500"/>','img/icons/magnific.png'],
+ ['ElevenLabs','ШІ-голос','AI voice','<path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/>','img/icons/elevenlabs.png'],
+ ['Claude','ШІ-помічник','AI assistant','','img/icons/claude.png']]};
+const MODELS=[['Veo','Google'],['Kling','Kuaishou'],['Seedance','ByteDance'],['Muse Video','Meta'],['Wan','Alibaba'],['MiniMax Video','MiniMax']];
+const M={uk:['','січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'],en:['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
+const MO={uk:'Моушн-дизайнер',en:'Motion designer'},VE={uk:'Відеомонтажер',en:'Video editor'};
+const JOBS=[
+ {n:'MyHomeQuote',a:[2025,3],b:[2026,10],r:MO,uk:'Рекламні відео для ринку США. Унікальна графіка й анімація бренду. Впровадив ШІ-інструменти для відео, фото й озвучення.',en:'Video ads for the US market. Custom graphics and brand animation. Brought in AI tools for video, images and voice-over.'},
+ {n:'ClickDealer',a:[2023,10],b:[2026,10],r:MO,uk:'Тисячі рекламних креативів для ринку США. Автоматизував роботу скриптами й плагінами: команда стала випускати вп’ятеро більше креативів.',en:'Thousands of ad creatives for the US market. Automated the work with scripts and plugins, so the team produced five times more creatives.'},
+ {n:'AdQuantum',a:[2020,2],b:[2023,10],r:MO,uk:'Промовідео та 2D-анімація для мобільних застосунків. Персонажі, інфографіка, титри, логотипи, повний постпродакшн.',en:'Promo videos and 2D animation for mobile apps. Characters, infographics, titles, logos and full post-production.'},
+ {n:'Proartinc',a:[2019,9],b:[2021,6],r:VE,uk:'Медіа. Монтаж, кольорокорекція та саунд-дизайн.',en:'Media. Editing, colour correction and sound design.'}];
+const $=i=>document.getElementById(i),nm=j=>lang=='en'&&j.e||j.n,dt=d=>d[0]+(d[1]-1)/12,T0=2019.4,T1=2027;
+const UK={};document.querySelectorAll('[data-i]').forEach(e=>UK[e.dataset.i]=e.innerHTML);
+let lang='uk',t=2023.9,on=true,drag=false,last=0;
+function render(){
+ document.documentElement.lang=lang;document.title=UI[lang].title;document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=(lang=='en'?EN:UK)[e.dataset.i]);
+ for(const l of['uk','en'])$('l-'+l).setAttribute('aria-pressed',l==lang);
+ $('wk').innerHTML=WORK.map(w=>`<a href="${w.url}"><div class="im"><div class="gl"><img src="img/${w.img}.webp" alt="">${w.v?`<video src="video/w-${w.img}.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>`:""}</div></div><h3>${w[lang][0]}</h3><p>${w[lang][1]}</p><small>${w.tools}</small></a>`).join('');
+ $('gps').innerHTML=ADS.map(a=>`<div class="gp"><h3>${a.n}</h3><p>${a[lang]}</p><div class="rl">${a.l.map(x=>{const t=x.t[lang]||x.t;return `<div>${x.v?`<video class="vd" src="video/${x.f}.mp4" poster="img/${x.f}.jpg" controls playsinline preload="none" aria-label="${t}"></video>`:x.p?`<img class="vd" src="img/${x.f}.jpg" alt="${t}">`:`<div class="vd sl">${UI[lang].soon}</div>`}<b>${t}</b></div>`}).join('')}</div></div>`).join('');mbt();
+ $('sk').innerHTML=SK[lang].map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+ $('t3').innerHTML=MODELS.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
+ for(const k in TOOLS)$(k).innerHTML=TOOLS[k].map(x=>`<li>${x[4]?`<img src="${x[4]}" alt="" width="46" height="46">`:`<svg viewBox="0 0 24 24" aria-hidden="true">${x[3]}</svg>`}<div><b>${x[0]}</b><span>${x[lang=='en'?2:1]}</span></div></li>`).join('');
+ $('jb').innerHTML=JOBS.map(j=>`<article><time>${M[lang][j.a[1]]} ${j.a[0]} – ${M[lang][j.b[1]]} ${j.b[0]}</time><div><h3>${nm(j)}</h3><span>${j.r[lang]}</span></div><p>${j[lang]}</p></article>`).join('');
+ $('lys').innerHTML=JOBS.map(j=>`<div class="ly"><span>${nm(j)}</span><div class="tr"><i style="left:${(dt(j.a)-T0)/(T1-T0)*100}%;width:${(dt(j.b)-dt(j.a))/(T1-T0)*100}%"></i></div></div>`).join('');
+ btn();draw()}
+function setLang(l,save){lang=l;render();if(save)try{localStorage.setItem('lang',l)}catch(e){}}
+$('ax').innerHTML=[2020,2021,2022,2023,2024,2025,2026].map(y=>`<b style="left:${(y-T0)/(T1-T0)*100}%">${y}</b>`).join('');
+function btn(){$('play').setAttribute('aria-label',UI[lang][on?'pause':'play']);$('play').innerHTML=on?'<svg viewBox="0 0 18 18"><path d="M3 2h4v14H3zM11 2h4v14h-4z" fill="currentColor"/></svg>':'<svg viewBox="0 0 18 18"><path d="M4 1l12 8-12 8z" fill="currentColor"/></svg>'}
+// ===== СЦЕНА =====
+const cv=$('stage'),g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still)on=false;
+const eo=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4);
+function draw(){
+ const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)return;if(cv.width!=w*d||cv.height!=h*d){cv.width=w*d;cv.height=h*d}g.setTransform(d,0,0,d,0,0);
+ const act=JOBS.filter(j=>t>=dt(j.a)&&t<dt(j.b)+.08),j=act[0]||JOBS[t>2026?0:JOBS.length-1],k=eo((t-dt(j.a))*2.6);
+ g.fillStyle='#140d08';g.fillRect(0,0,w,h);
+ // sun and hills travel with the playhead
+ const q=(t-T0)/(T1-T0),u=Math.min(h,w*.6);{const sx=w*(.12+.76*q),sy=h*(.62-.34*Math.sin(q*Math.PI)),R=u*.34,gl=g.createRadialGradient(sx,sy,R*.6,sx,sy,R*3.4);gl.addColorStop(0,'rgba(255,106,0,.55)');gl.addColorStop(.35,'rgba(255,90,0,.2)');gl.addColorStop(1,'rgba(255,90,0,0)');g.fillStyle=gl;g.fillRect(0,0,w,h);g.fillStyle='#c2470a';g.beginPath();g.arc(sx,sy,R,0,7);g.fill()}
+ for(const[c,b,a,s,f]of[['#24160c',.66,.10,2.2,3],['#0a0705',.82,.07,3.4,6]]){g.fillStyle=c;g.beginPath();g.moveTo(0,h);for(let x=0;x<=w+8;x+=8)g.lineTo(x,h*(b+a*Math.sin(x/w*s*3+q*f+b*9)));g.lineTo(w,h);g.fill()}
+ // keyframed ball with onion skin
+ const P=v=>{const m=((v*2.2)%1+1)%1,n=Math.floor(v*2.2);const y=4*m*(1-m);return[w*(.5+.42*Math.sin(n*1.7+m*1.7)),h*(.84-.6*y),y]};
+ g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=2;g.setLineDash([2,8]);g.lineCap='round';g.beginPath();for(let i=0;i<=40;i++){const[x,y]=P(t-.45+i*.0225);i?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();g.setLineDash([]);
+ for(let i=5;i>=0;i--){const[x,y,a]=P(t-i*.028),r=u*.075,s=a<.12?1-(.12-a)*3:1;g.globalAlpha=i?.10+.06*(5-i):1;g.fillStyle='#ffa04d';g.shadowColor='#ff7a1a';g.shadowBlur=i?0:u*.12*(window.devicePixelRatio||1);g.beginPath();g.ellipse(x,y+r*(1-s),r/s,r*s,0,0,7);g.fill()}g.globalAlpha=1;g.shadowBlur=0;
+ // kinetic company name
+ const s=nm(j);let f=Math.min(h*.5,w*.2);g.font=`900 ${f}px "Sofia Sans Extra Condensed","Arial Narrow",sans-serif`;const mw=g.measureText(s).width;if(mw>w*.86){f*=w*.86/mw;g.font=`900 ${f}px "Sofia Sans Extra Condensed","Arial Narrow",sans-serif`}
+ g.textBaseline='alphabetic';g.fillStyle='#fbf6f2';let x=w*.05;[...s].forEach((c,i)=>{const p=eo((t-dt(j.a))*2.6-i*.09),cw=g.measureText(c).width;g.save();g.globalAlpha=p;g.translate(x,h*.56+(1-p)*f*.9);g.rotate((1-p)*.35);g.fillText(c,0,0);g.restore();x+=cw});
+ g.globalAlpha=k;g.font=`700 ${Math.max(17,h*.075)}px Onest,sans-serif`;g.fillText(j.r[lang],w*.05,h*.56+Math.max(28,h*.13));g.globalAlpha=1;
+ $('now').textContent=act.length>1?act.map(nm).join(' + '):s;$('yr').textContent=Math.min(2026,Math.floor(t));
+ document.querySelectorAll('.ly').forEach((e,i)=>e.classList.toggle('on',act.includes(JOBS[i])));$('ph').firstElementChild.style.left=q*100+'%';$('tl').setAttribute('aria-valuenow',Math.min(2026,Math.floor(t)));$('tl').setAttribute('aria-valuetext',`${Math.min(2026,Math.floor(t))}, ${s}`)}
+let vis=true;const io=new IntersectionObserver(e=>vis=e[0].isIntersecting);io.observe(cv);
+function loop(n){const dl=Math.min(50,n-last);last=n;if(on&&!drag&&vis){t+=dl/1000*.42;if(t>2026.95)t=2019.6;draw()}requestAnimationFrame(loop)}requestAnimationFrame(loop);
+const seek=e=>{const r=$('ph').getBoundingClientRect();t=T0+Math.min(.995,Math.max(.02,(e.clientX-r.left)/r.width))*(T1-T0);draw()};
+$('tl').addEventListener('pointerdown',e=>{drag=true;$('tl').setPointerCapture(e.pointerId);seek(e)});$('tl').addEventListener('pointermove',e=>drag&&seek(e));for(const x of['pointerup','pointercancel'])$('tl').addEventListener(x,()=>drag=false);
+$('tl').addEventListener('keydown',e=>{const s={ArrowRight:.25,ArrowLeft:-.25}[e.key];if(s){e.preventDefault();on=false;btn();t=Math.min(2026.95,Math.max(2019.6,t+s));draw()}});
+// відео в обкладинках: грає при наведенні (миша, клавіатура), на телефоні коли картка в центрі екрана. Файл video/w-<img>.mp4 і v:1 у WORK
+const pv=(a,go)=>{const v=a&&a.querySelector('.gl video');if(!v)return;if(go&&!still){v.muted=true;v.play().then(()=>v.classList.add('on')).catch(()=>{})}else{v.classList.remove('on');v.pause()}};
+const wa=e=>e.target.closest&&e.target.closest('#wk a');
+if(matchMedia('(hover:hover)').matches){$('wk').addEventListener('pointerover',e=>{const a=wa(e);if(a&&!a.contains(e.relatedTarget))pv(a,1)});$('wk').addEventListener('pointerout',e=>{const a=wa(e);if(a&&!a.contains(e.relatedTarget))pv(a,0)})}
+else{const o=new IntersectionObserver(l=>l.forEach(x=>pv(x.target,x.isIntersecting)),{rootMargin:'-35% 0px -35% 0px'});const w=()=>{o.disconnect();document.querySelectorAll('#wk a').forEach(a=>o.observe(a))};new MutationObserver(w).observe($('wk'),{childList:true});w()}
+$('wk').addEventListener('focusin',e=>pv(wa(e),1));$('wk').addEventListener('focusout',e=>pv(wa(e),0));
+let open=false;function mbt(){$('mb').firstElementChild.textContent=UI[lang][open?'less':'more'];$('mb').setAttribute('aria-expanded',open);$('more').classList.toggle('op',open);$('more').inert=!open}
+$('mb').onclick=()=>{open=!open;mbt();if(open)setTimeout(()=>$('more').scrollIntoView({block:'start',behavior:still?'auto':'smooth'}),250);else document.querySelectorAll('#more video').forEach(v=>v.pause())};
+$('reels').addEventListener('play',e=>{on=false;btn();document.querySelectorAll('video').forEach(v=>v!=e.target&&v.pause())},true);
+$('play').onclick=()=>{on=!on;btn()};
+for(const l of['uk','en'])$('l-'+l).onclick=()=>setLang(l,true);
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText('ihorpechonka@gmail.com');$('cp').textContent=UI[lang].copied}catch(e){const r=document.createRange();r.selectNodeContents($('mail'));getSelection().removeAllRanges();getSelection().addRange(r)}setTimeout(()=>$('cp').innerHTML=(lang=='en'?EN:UK).cp,1800)};
+const ro=new ResizeObserver(draw);ro.observe(cv);if(document.fonts)document.fonts.ready.then(draw);
+// мова: #en або #uk у посиланні → збережений вибір → мова браузера
+let sv;try{sv=localStorage.getItem('lang')}catch(e){}const hs=location.hash.slice(1);addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h=='en'||h=='uk')setLang(h)});
+setLang(['en','uk'].includes(hs)?hs:['en','uk'].includes(sv)?sv:/^(uk|ru)/i.test(navigator.language||'uk')?'uk':'en');
+}</script></body></html>
